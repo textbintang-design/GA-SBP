@@ -1,0 +1,2 @@
+const sc=v=>({Aktif:"ok",Dipakai:"ok",Terpakai:"ok",Stok:"",Terjual:"warn",Dimusnahkan:"bad",Baik:"ok",Lunas:"ok",Selesai:"ok",Servis:"warn","Perlu Perbaikan":"warn","Belum Lunas":"warn",Berjalan:"",Tertunda:"warn",Menunggu:"warn",Disetujui:"ok",Ditolak:"bad",Nonaktif:"bad",Rusak:"bad",Perusahaan:"ok",Pribadi:"warn","Sudah Isi Ulang":"ok","Belum Isi Ulang":"bad","Segera Isi Ulang":"warn"}[v]??"");
+const MONEY=["jml","budget","biaya","building","rata","stok","selisih","stokupd","premi"],NOFMT=["no","tahun","umur"];
